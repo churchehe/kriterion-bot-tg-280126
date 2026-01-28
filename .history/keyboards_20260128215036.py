@@ -1,0 +1,37 @@
+# keyboards.py
+from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
+
+def get_language_keyboard() -> InlineKeyboardMarkup:
+    buttons = [
+        [InlineKeyboardButton(text="English", callback_data="lang:en")],
+        [InlineKeyboardButton(text="Русский", callback_data="lang:ru")],
+        [InlineKeyboardButton(text="中文", callback_data="lang:zh")],
+        [InlineKeyboardButton(text="Español", callback_data="lang:es")],
+    ]
+    return InlineKeyboardMarkup(inline_keyboard=buttons)
+
+
+def get_rating_keyboard(current: int = 0) -> InlineKeyboardMarkup:
+    buttons = []
+    for i in range(1, 6):
+        text = f"{i} ⭐" if i == current else str(i)
+        buttons.append(InlineKeyboardButton(text=text, callback_data=f"set:{i}"))
+    second_row = [
+        InlineKeyboardButton(text="Пропустить", callback_data="skip"),
+        InlineKeyboardButton(text="Подтвердить", callback_data="confirm"),
+        InlineKeyboardButton(text="Отмена", callback_data="cancel"),
+    ]
+    return InlineKeyboardMarkup(inline_keyboard=[buttons, second_row])
+
+
+def get_studios_keyboard(studios: List[Dict], translate_func) -> InlineKeyboardMarkup:
+    """
+    Генерирует клавиатуру выбора студий.
+    translate_func — это _ из data хендлера.
+    """
+    buttons = []
+    for s in studios:
+        name = s.get('name', 'Неизвестно')
+        text = translate_func("select_studio").format(name=name)
+        buttons.append([InlineKeyboardButton(text=text, callback_data=f"studio:{s['id']}")])
+    return InlineKeyboardMarkup(inline_keyboard=buttons)

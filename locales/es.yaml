@@ -1,0 +1,85 @@
+start_welcome: "¡Bienvenido! Introduce el nombre del autor o estudio que deseas evaluar."
+language_change: "Cambiar idioma"
+cancel: "Cancelar"
+banned_message: "Has sido bloqueado y ya no puedes enviar valoraciones."
+studio_found: "Estudio encontrado:\nID: {id}\nNombre corto: {short_name}\nNombre: {name}\nValoración media: {avg}/5"
+multiple_studios: "Se encontraron varios estudios. Por favor, selecciona uno:"
+select_studio: "Seleccionar {name}"
+no_studio_found: "No se encontró ningún estudio. Intenta una búsqueda más precisa."
+already_rated: "Ya has enviado una valoración para este estudio."
+rating_instruction: |
+  1 — catastróficamente malo, prácticamente inutilizable
+  2 — problemas graves, imprimible solo con un esfuerzo considerable
+  3 — nivel medio, aceptable con reservas
+  4 — bueno, por encima de la media, agradable de trabajar
+  5 — calidad excepcional en esta categoría
+criterion: "Criterio {num}/{total}"
+current_rating: "Valoración actual: {val}"
+confirm: "Confirmar"
+skip: "Omitir"
+verification_prompt: |
+  Verificación obligatoria de impresión
+  Por favor, proporciona al menos un enlace directo a una foto de tu modelo impreso o proyecto terminado.
+  Ejemplos de enlaces válidos:
+  • https://t.me/+N4zuK3JG_10zNzVi (tu mensaje en un chat)
+  • https://youtu.be/tu_video (YouTube)
+  • https://i.imgur.com/tu_foto.jpg (Imgur)
+  • https://www.pinterest.com/pin/tu_pin/ (Pinterest)
+  • https://www.artstation.com/artwork/tu_arte (ArtStation)
+  • https://www.instagram.com/p/tu_post/ (Instagram)
+  • https://tu-sitio.com/model-photo.jpg (tu sitio web)
+  Puedes proporcionar varios enlaces, separados por espacios o saltos de línea.
+  La valoración no se guardará sin un enlace directo a una foto.
+rating_saved: "Valoración guardada correctamente."
+rating_canceled: "Valoración cancelada."
+error: "Ha ocurrido un error. Por favor, inténtalo de nuevo."
+ban_usage: "/ban <user_id>"
+ignore_usage: "/ignore <user_id>"
+user_banned: "El usuario {id} ha sido bloqueado."
+user_ignored: "Las valoraciones del usuario {id} ahora se ignoran."
+user_unbanned: "El usuario {id} ha sido desbloqueado."
+user_unignored: "Las valoraciones del usuario {id} ya no se ignoran."
+not_admin: "No eres administrador."
+deep_link_start: "Iniciando la valoración del estudio {name}"
+rate_limit: "Has alcanzado el límite diario de valoraciones (5 valoraciones por día)."
+rate_limit_reset: "Por favor, inténtalo de nuevo mañana."
+rate_limit_reset_in: "Por favor, inténtalo de nuevo en {time}."
+rate_limit_remaining: "Te quedan {count} intentos de valoración."
+
+
+model_quality_title: "Calidad del modelo (calidad general del modelo)"
+model_quality_description: "Impresión general del modelo como producto destinado a la impresión."
+
+technical_quality_title: "Calidad técnica"
+technical_quality_description: "Limpieza de la geometría, ausencia de errores, grosor correcto de las paredes."
+
+support_friendly_title: "Amigable con soportes"
+support_friendly_description: "Facilidad para colocar y retirar los soportes."
+
+post_processing_title: "Post-procesado"
+post_processing_description: "Facilidad de lijado, pegado y limpieza."
+
+paint_friendly_title: "Amigable con pintura"
+paint_friendly_description: "Suavidad de las superficies, facilidad de imprimación y pintado."
+
+originality_creativity_title: "Originalidad y creatividad"
+originality_creativity_description: "Novedad de la idea y valor artístico."
+
+matching_description_title: "Correspondencia con la descripción / expectativas"
+matching_description_description: "En qué medida el modelo coincide con la vista previa y la descripción."
+
+printability_title: "Imprimibilidad / fiabilidad de impresión"
+printability_description: "Estabilidad de la impresión en diferentes impresoras y materiales."
+
+file_quality_title: "Calidad del archivo"
+file_quality_description: "Limpieza del archivo STL/OBJ, compatibilidad con slicers, ausencia de artefactos."
+
+material_time_efficiency_title: "Eficiencia de material y tiempo"
+material_time_efficiency_description: "Consumo de filamento y tiempo total de impresión."
+
+scale_ability_title: "Escalabilidad"
+scale_ability_description: "Comportamiento del modelo al reducir o aumentar su tamaño."
+
+skip: "Omitir"
+confirm: "Confirmar"
+cancel: "Cancelar"

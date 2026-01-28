@@ -1,0 +1,85 @@
+start_welcome: "欢迎！请输入您想评分的设计师或工作室名称。"
+language_change: "更改语言"
+cancel: "取消"
+banned_message: "您已被封禁，无法继续提交评分。"
+studio_found: "找到的工作室：\nID: {id}\n简称: {short_name}\n名称: {name}\n平均评分: {avg}/5"
+multiple_studios: "找到多个工作室，请选择一个："
+select_studio: "选择 {name}"
+no_studio_found: "未找到相关工作室，请尝试更精确的搜索。"
+already_rated: "您已经为该工作室提交过评分。"
+rating_instruction: |
+  1 — 灾难性差，几乎无法使用
+  2 — 存在严重问题，打印需付出极大努力才能成功
+  3 — 中等水平，可接受但有明显保留意见
+  4 — 良好，超出平均水准，使用体验较佳
+  5 — 该类别中的卓越品质
+criterion: "评分项 {num}/{total}"
+current_rating: "当前评分：{val}"
+confirm: "确认"
+skip: "跳过"
+verification_prompt: |
+  强制打印验证
+  请至少提供一张您打印完成模型或成品项目的真实照片直链。
+  有效链接示例：
+  • https://t.me/+N4zuK3JG_10zNzVi（您在某个群组/频道中的消息）
+  • https://youtu.be/your_video（YouTube）
+  • https://i.imgur.com/your_photo.jpg（Imgur）
+  • https://www.pinterest.com/pin/your_pin/（Pinterest）
+  • https://www.artstation.com/artwork/your_art（ArtStation）
+  • https://www.instagram.com/p/your_post/（Instagram）
+  • https://your-site.com/model-photo.jpg（您的个人网站）
+  您可以提供多个链接，用空格或换行分隔。
+  未提供有效的照片直链，评分将不会被保存。
+rating_saved: "评分保存成功。"
+rating_canceled: "评分已取消。"
+error: "发生错误，请稍后再试。"
+ban_usage: "/ban <user_id>"
+ignore_usage: "/ignore <user_id>"
+user_banned: "用户 {id} 已被封禁。"
+user_ignored: "用户 {id} 的评分现已被忽略。"
+user_unbanned: "用户 {id} 已解除封禁。"
+user_unignored: "用户 {id} 的评分不再被忽略。"
+not_admin: "您不是管理员。"
+deep_link_start: "开始为工作室 {name} 评分"
+rate_limit: "您已达到每日评分上限（每天5次）。"
+rate_limit_reset: "请明天再试。"
+rate_limit_reset_in: "请在 {time} 后再试。"
+rate_limit_remaining: "您还剩余 {count} 次评分机会。"
+
+# 评分标准部分
+model_quality_title: "模型整体品质"
+model_quality_description: "作为打印成品的整体观感与产品水准。"
+
+technical_quality_title: "技术质量"
+technical_quality_description: "几何体干净程度、无错误、壁厚合理性。"
+
+support_friendly_title: "支撑友好度"
+support_friendly_description: "添加和移除支撑的难易程度。"
+
+post_processing_title: "后处理友好度"
+post_processing_description: "打磨、粘接、清洁的难易程度。"
+
+paint_friendly_title: "上色友好度"
+paint_friendly_description: "表面光滑度、底漆与涂装的难易程度。"
+
+originality_creativity_title: "原创性与创意"
+originality_creativity_description: "设计理念的新颖程度与艺术价值。"
+
+matching_description_title: "与描述/预览一致性"
+matching_description_description: "模型与宣传图及描述的符合程度。"
+
+printability_title: "可打印性 / 稳定性"
+printability_description: "在不同打印机与材料上的打印一致性与成功率。"
+
+file_quality_title: "文件质量"
+file_quality_description: "STL/OBJ文件干净度、切片软件兼容性、无破面或瑕疵。"
+
+material_time_efficiency_title: "材料与时间效率"
+material_time_efficiency_description: "耗材用量与总打印时间的合理性。"
+
+scale_ability_title: "缩放适应性"
+scale_ability_description: "模型放大或缩小后的表现与细节保持能力。"
+
+skip: "跳过"
+confirm: "确认"
+cancel: "取消"
